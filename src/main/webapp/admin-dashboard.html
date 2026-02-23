@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+  <div class="nav-left">
+  <a href="index.html" class="logo">Employment</a>
+  <input class="search" placeholder="Search">
+  </div>
+  
+  <div class="nav-center">
+  
+  <a href="#" onclick="showSection('dashboard')">Dashboard</a>
+  <a href="#" onclick="showSection('jobs')">Jobs</a>
+  <a href="#" onclick="showSection('employers')">Employers</a>
+  <a href="#" onclick="showSection('candidates')">Candidates</a>
+  <a href="#" onclick="showSection('applications')">Applications</a>
+  <a href="#" onclick="showSection('reports')">Reports</a>
+  <a href="#" onclick="showSection('content')">Content</a>
+  <a href="#" onclick="showSection('settings')">Settings</a>
+  
+  </div>
+  
+  <div class="nav-right">
+  
+  <div class="profile-small" onclick="toggleProfile()">
+  <img src="https://via.placeholder.com/35">
+  <span>Sunny</span>
+  </div>
+  
+  <div class="profile-dropdown" id="profileDropdown">
+  <a href="#">My Profile</a>
+  <a href="#">Settings</a>
+  <a href="#" onclick="logout()">Logout</a>
+  </div>
+  
+  </div>
+  
+  </nav>
+
+<!-- SIDEBAR PROFILE -->
+<aside class="sidebar">
+<img src="https://via.placeholder.com/80">
+<h3>Sunny Raj</h3>
+<p>Admin</p>
+<p>sunny@email.com</p>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="content">
+
+  <section id="dashboard" class="page">
+  <h2>Dashboard</h2>
+  <p>Overview widgets here</p>
+  </section>
+  
+  <section id="jobs" class="page" style="display:none">
+  <h2>Jobs</h2>
+  <p>Job management table</p>
+  </section>
+  
+  <section id="employers" class="page" style="display:none">
+  <h2>Employers</h2>
+  </section>
+  
+  <section id="candidates" class="page" style="display:none">
+  <h2>Candidates</h2>
+  </section>
+  
+  <section id="applications" class="page" style="display:none">
+  <h2>Applications</h2>
+  </section>
+  
+  <section id="reports" class="page" style="display:none">
+  <h2>Reports</h2>
+  </section>
+  
+  <section id="content" class="page" style="display:none">
+  <h2>Content</h2>
+  </section>
+  
+  <section id="settings" class="page" style="display:none">
+  <h2>Settings</h2>
+  </section>
+  
+  </main>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employment – Job Portal</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<a href="index.html" class="logo">Employment</a>
+
+<div class="search-wrapper" id="searchWrapper">
+<input class="search-collapsed" id="collapsedSearch"
+placeholder="Search jobs here">
+
+<div class="search-expanded">
+<input id="jobInput"
+placeholder="Enter keyword / designation / companies">
+
+<select id="expInput">
+<option value="">Select experience</option>
+<option value="0">0–1 Years</option>
+<option value="2">2–5 Years</option>
+<option value="5">5+ Years</option>
+</select>
+
+<input id="locationInput" placeholder="Enter location">
+<button id="searchBtn">Search</button>
+</div>
+</div>
+
+<div class="nav-right">
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+</div>
+
+</nav>
+
+<!-- FIXED ADS SIDEBAR -->
+<aside class="ads-sidebar">
+
+<h3>Sponsored</h3>
+
+<div class="ad-card">🔥 DevOps Course</div>
+<div class="ad-card">💼 Resume Builder</div>
+<div class="ad-card">📘 AWS Certification</div>
+<div class="ad-card">🚀 Terraform Mastery</div>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="content-area">
+
+<section class="hero">
+<h1>Find Your Dream Career</h1>
+<p>Browse thousands of opportunities tailored to your skills.</p>
+</section>
+
+<p id="noJobs" class="empty">No jobs found 😕</p>
+
+<section class="jobs">
+
+<div class="job-card"
+data-title="software engineer"
+data-location="hyderabad"
+data-exp="2">
+<h3>Software Engineer</h3>
+<p>Hyderabad • 2+ Years</p>
+</div>
+
+<div class="job-card"
+data-title="qa tester"
+data-location="bangalore"
+data-exp="1">
+<h3>QA Tester</h3>
+<p>Bangalore • 1+ Year</p>
+</div>
+
+<div class="job-card"
+data-title="data engineer"
+data-location="pune"
+data-exp="5">
+<h3>Data Engineer</h3>
+<p>Pune • 5+ Year</p>
+</div>
+
+<div class="job-card"
+data-title="devops engineer"
+data-location="chennai"
+data-exp="3">
+<h3>DevOps Engineer</h3>
+<p>Chennai • 3+ Year</p>
+</div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+© 2026 Employment
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
